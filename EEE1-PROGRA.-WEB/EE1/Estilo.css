@@ -1,0 +1,44 @@
+
+.logo{
+    background-color: red;
+    
+}
+header{
+    font-family: Arial, sans-serif;
+}
+
+.botonrojo{
+    background-color: red;
+    color: white;
+}
+.botonazul{
+    background-color:  royalblue;
+    color: white;
+}
+div{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-image:-o-linear-gradient(to bottom, red, white);
+}
+.banner{
+    width: "300";
+    height: "400";
+    margin-left: 40px;
+    margin-right: 40px;
+    padding: 0;
+    border-radius: 3%;
+    size-adjust: 50%;
+    margin: auto;
+    
+}
+table{
+    align-items: center;
+    text-align: center;
+    margin: auto;
+    font-family: Arial, sans-serif;
+    width: 300;
+    padding: 30px;
+}
+h2{
+    font-size: larger;
+}
